@@ -1,0 +1,23 @@
+{
+  "timestamp_utc": "2026-12-23T18:00:51.976755+00:00",
+  "model": "/home/pi/260926Deployment/Ours/best_model.onnx",
+  "data": "/home/pi/260926Deployment/subject_06.mat",
+  "samples": 166,
+  "precision": "FP32",
+  "batch_size": 1,
+  "threads": 1,
+  "warmup_runs": 50,
+  "platform": "Linux-6.12.47+rpt-rpi-v8-aarch64-with-glibc2.41",
+  "python": "3.13.5",
+  "latency": {
+    "inferences": 3320,
+    "mean_ms": 2.8984518361445786,
+    "std_ms": 0.24142457731211128,
+    "median_ms": 2.8761875,
+    "p95_ms": 2.9699725999999997,
+    "min_ms": 2.818882,
+    "max_ms": 6.446957,
+    "wall_time_s": 9.651486166,
+    "throughput_samples_s": 343.98847419950806
+  }
+}
