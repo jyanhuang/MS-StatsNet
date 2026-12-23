@@ -268,7 +268,7 @@ def train_one_fold(
 
     dropout = cfg.get("dropout", 0.35 if cfg["tag"] == "cross_subject_dropout035" else 0.30)
 
-    net = FDNetCNN_CrossSubject(
+    net = MSStatsNet_CrossSubject(
         classes=2,
         sampleChannel=30,
         sampleLength=384,
