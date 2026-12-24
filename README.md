@@ -153,8 +153,8 @@ The final log reports the mean and standard deviation of each metric across the 
 The random seeds for NumPy and PyTorch are set to `42`:
 
 ```python
-torch.manual_seed(42)
-np.random.seed(42)
+torch.manual_seed(0)
+np.random.seed(0)
 ```
 
 Exact results may still vary depending on the PyTorch version, CUDA version, GPU hardware, and nondeterministic CUDA operations.
